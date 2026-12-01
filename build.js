@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path');process.chdir(__dirname);let s=fs.readFileSync('index.template','utf8');for(const [k,f] of [['CSS','style.css'],['ENGINE','engine.js'],['ART','art.js'],['CLIENT','client.js']])s=s.replace('/*'+k+'*/',()=>fs.readFileSync(f,'utf8'));fs.writeFileSync('index.html',s);
