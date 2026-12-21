@@ -15,3 +15,17 @@
 .invite-details p{margin:0}.invite-link{width:100%;font-size:12px;text-overflow:ellipsis;cursor:text}
 .copy-status{color:var(--gold);min-height:1em;font-size:12px}.invite-join{width:100%;margin-top:8px}
 @media(max-width:540px) and (orientation:portrait){.room-invite{grid-template-columns:1fr;gap:10px;padding:12px}.qr-side{order:1}#roomQR{max-width:216px}.invite-details{align-items:stretch}.invite-details .roomcode{font-size:32px}.room-invite .copy-status:empty{display:none}}
+
+/* V1.4 — six kitchens, dedicated mechanic indicators, responsive map picker */
+.mapgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.map canvas{height:91px;object-fit:cover}
+.map small{line-height:1.25}
+.map-hint{background:#142632;border-left:3px solid var(--gold);border-radius:6px;padding:8px 10px;color:#cfddd6;font-size:12px;line-height:1.5;margin:8px 0}
+.lobby-map b{color:var(--gold)}
+.challenge-status{grid-column:1/-1;background:#283c49;border:1px solid #f3c58b45;border-radius:8px;color:#f9d6aa;font-size:12px;font-weight:700;padding:6px 10px;line-height:1.35}
+.challenge-status[hidden]{display:none}
+.challenge-status.warning{background:#64432e;border-color:#e9b471;color:#fff0c6}
+.recipe-label{display:block;color:var(--gold);font-size:11px;margin:8px 0 2px}
+.dessert-orders .needs{line-height:1.35}
+@media(max-width:620px) and (orientation:portrait){.mapgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.map canvas{height:63px}.map b{font-size:13px;margin:4px 6px}.map small{display:block;font-size:10px;margin:3px 6px 6px}.map-hint{font-size:11px}.challenge-status{font-size:11px;padding:4px 7px}.orders.dessert-orders{grid-template-rows:repeat(2,70px);min-height:144px}.dessert-orders .order{height:70px;grid-template-columns:27px 1fr}.dessert-orders .needs{font-size:10px;line-height:1.2;overflow-wrap:anywhere}}
+@media(max-height:520px) and (orientation:landscape){.map canvas{height:49px}.map b{font-size:12px;margin:3px 6px}.map small{font-size:10px;display:block;margin:3px 6px}.challenge-status{font-size:10px;padding:3px 5px}}
