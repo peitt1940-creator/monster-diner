@@ -4,3 +4,14 @@
 .controls{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:contain}.joy{width:140px;height:140px;flex:0 0 140px;background:radial-gradient(circle,#405b67 0 22%,#2f4655 23% 64%,#20313e 65%);border:2px solid #ffffff35;cursor:grab;isolation:isolate}.joy.held{border-color:#f3c58b99;cursor:grabbing}.knob{width:48px;height:48px;left:calc(50% - 24px);top:calc(50% - 24px);z-index:2;will-change:transform}.joy:before,.joy:after{background:#ffffff22}.joy:before{width:2px}.action{touch-action:none;-webkit-touch-callout:none}.joy,.action{-webkit-tap-highlight-color:transparent}
 @media(max-width:620px) and (orientation:portrait){.orders{grid-template-rows:repeat(2,54px);min-height:112px;gap:4px}.order{height:54px;overflow:hidden}.order strong,.needs{line-height:1.2}.controls{gap:8px;padding:6px 2px}.joy{width:132px;height:132px;flex-basis:132px}.action{width:96px;flex-basis:96px;height:78px}.hand{min-width:0}.hand small{overflow-wrap:anywhere}}
 @media(max-height:520px) and (orientation:landscape){.main{grid-template-columns:112px minmax(0,1fr) 94px;grid-template-rows:auto auto auto;align-items:center}.stage{grid-column:2;grid-row:2}.controls{display:contents}.joy{grid-column:1;grid-row:2;width:106px;height:106px;flex-basis:106px;justify-self:center}.knob{width:40px;height:40px;left:calc(50% - 20px);top:calc(50% - 20px)}.action{grid-column:3;grid-row:2;justify-self:center;width:86px;height:65px}.hand{grid-column:2;grid-row:3}.layout{grid-template-columns:minmax(0,1fr) 165px}.stage canvas{max-height:calc(100dvh - 110px)}}
+
+/* V1.3 — classroom room invitations */
+.room-invite{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;border:1px solid #f3c58b45;background:#172a36;border-radius:16px;padding:16px;margin:14px 0}
+.qr-side{display:flex;justify-content:center;min-width:0}
+#roomQR{width:100%;max-width:256px;height:auto;aspect-ratio:1;image-rendering:pixelated;background:#fff;border-radius:8px;touch-action:auto}
+#roomQR[hidden]{display:none}
+.invite-details{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0}
+.invite-details .roomcode{font-size:clamp(25px,4vw,42px);line-height:1.1;letter-spacing:.09em}
+.invite-details p{margin:0}.invite-link{width:100%;font-size:12px;text-overflow:ellipsis;cursor:text}
+.copy-status{color:var(--gold);min-height:1em;font-size:12px}.invite-join{width:100%;margin-top:8px}
+@media(max-width:540px) and (orientation:portrait){.room-invite{grid-template-columns:1fr;gap:10px;padding:12px}.qr-side{order:1}#roomQR{max-width:216px}.invite-details{align-items:stretch}.invite-details .roomcode{font-size:32px}.room-invite .copy-status:empty{display:none}}
